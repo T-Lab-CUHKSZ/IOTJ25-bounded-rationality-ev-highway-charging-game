@@ -538,28 +538,26 @@ where `D` is the predicted charging demand (from the BNE simulation) and `Pe` is
 
 ## Citation
 
-If you use this code in your research, please cite the paper:
+If you use this code in your research, please cite both the journal paper and its earlier conference version:
 
 ```bibtex
 @article{yan2025incorporating,
-  title={Incorporating Bounded Rationality into Electric Vehicle Highway Charging Decisions: A Bayesian Game Analysis},
+  title={Incorporating bounded rationality into electric vehicle highway charging decisions: A bayesian game analysis},
   author={Yan, Huanyu and Tang, Xiaoying},
   journal={IEEE Internet of Things Journal},
+  volume={12},
+  number={11},
+  pages={15249--15260},
   year={2025},
   publisher={IEEE}
 }
-```
 
-Earlier conference version:
-
-```bibtex
 @inproceedings{yan2023incorporating,
-  title={Incorporating Range Anxiety into Electric Vehicle Highway Charging Decisions: A Bayesian Game Analysis},
+  title={Incorporating Range Anxiety into Electric Vehicle Highway Charging Decisions: A Bayesian Game Analysis✱},
   author={Yan, Huanyu and Tang, Xiaoying},
   booktitle={Proceedings of the 14th ACM International Conference on Future Energy Systems},
   pages={184--188},
-  year={2023},
-  doi={10.1145/3575813.3595195}
+  year={2023}
 }
 ```
 
