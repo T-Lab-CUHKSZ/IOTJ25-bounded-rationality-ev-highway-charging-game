@@ -53,7 +53,7 @@ data (July 2024). EVs are assumed to be 2% of total traffic.
 
 <div align="center">
 
-<img src="../figures/system.jpg" width="850">
+<img src="figures/system.jpg" width="850">
 
 **Fig. 1** - System overview: EV owners make charging decisions at each CS based on road network information and behavior analysis of other vehicles.
 
