@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the following paper."
+title: "Incorporating Bounded Rationality into Electric Vehicle Highway Charging Decisions: A Bayesian Game Analysis"
+type: article
+authors:
+  - given-names: Huanyu
+    family-names: Yan
+    affiliation: "The Chinese University of Hong Kong (Shenzhen)"
+    email: huanyuyan@link.cuhk.edu.cn
+    orcid: "https://orcid.org/0000-0001-9619-066X"
+  - given-names: Xiaoying
+    family-names: Tang
+    affiliation: "The Chinese University of Hong Kong (Shenzhen)"
+    email: tangxiaoying@cuhk.edu.cn
+    orcid: "https://orcid.org/0000-0003-3955-1195"
+journal:
+  name: "IEEE Internet of Things Journal"
+  publisher:
+    name: "IEEE"
+date-released: "2025"
+url: "https://doi.org/10.1109/JIOT.2025.3530449"
+doi: "10.1109/JIOT.2025.3530449"
+repository-code: "https://github.com/T-Lab-CUHKSZ/IOTJ25-bounded-rationality-ev-highway-charging-game"
+keywords:
+  - electric vehicle
+  - highway charging
+  - bounded rationality
+  - range anxiety
+  - prospect theory
+  - Bayesian game
+  - Bayesian Nash equilibrium
+license: MIT

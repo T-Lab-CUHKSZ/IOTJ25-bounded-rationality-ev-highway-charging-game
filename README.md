@@ -1,18 +1,25 @@
-# Incorporating Bounded Rationality into EV Highway Charging Decisions: A Bayesian Game Analysis
+# Incorporating Bounded Rationality into Electric Vehicle Highway Charging Decisions: A Bayesian Game Analysis
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![MATLAB R2020+](https://img.shields.io/badge/MATLAB-R2020+-orange.svg)](https://www.mathworks.com/products/matlab.html)
 [![IEEE IoT-J](https://img.shields.io/badge/IEEE-IoT--J-blue.svg)](https://ieeexplore.ieee.org/abstract/document/10843718/)
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FJIOT.2025.3530449-blue)](https://doi.org/10.1109/JIOT.2025.3530449)
 
 > **Paper**: Huanyu Yan and Xiaoying Tang, "Incorporating Bounded Rationality into Electric Vehicle Highway Charging Decisions: A Bayesian Game Analysis," *IEEE Internet of Things Journal*, 2025.
 >
 > **Paper Link**: <https://ieeexplore.ieee.org/abstract/document/10843718/>
+>
+> **DOI**: <https://doi.org/10.1109/JIOT.2025.3530449>
+>
+> **arXiv** (open-access version): <https://arxiv.org/abs/2608.16132>
 >
 > **Earlier Version**: Huanyu Yan and Xiaoying Tang, "Incorporating Range Anxiety into Electric Vehicle Highway Charging Decisions: A Bayesian Game Analysis," *Proc. 14th ACM International Conference on Future Energy Systems (e-Energy)*, 2023. DOI: [10.1145/3575813.3595195](https://doi.org/10.1145/3575813.3595195)
 >
 > **Authors**: Huanyu Yan (huanyuyan@link.cuhk.edu.cn), Xiaoying Tang (tangxiaoying@cuhk.edu.cn)
 >
 > **Affiliation**: School of Science and Engineering, The Chinese University of Hong Kong, Shenzhen
+
+**TL;DR** — How do range-anxious EV drivers decide where to charge on a highway? We model the decision as a Bayesian game with private state of charge, prove a unique Bayesian Nash Equilibrium, and solve it by binary search. Calibrated on England A1/A2 traffic and Singapore electricity prices, high risk aversion raises the charging threshold from 33.3% to 45.7% SoC and can quadruple queue lengths.
 
 ---
 
@@ -64,6 +71,7 @@ data (July 2024). EVs are assumed to be 2% of total traffic.
 ## Table of Contents
 
 - [Overview](#overview)
+- [中文摘要](#中文摘要)
 - [Key Contributions](#key-contributions)
 - [Method Summary](#method-summary)
 - [Repository Structure](#repository-structure)
@@ -91,9 +99,17 @@ The core problem:
 
 We model this as a **Bayesian game** and solve for the **Bayesian Nash Equilibrium (BNE)**, proving its existence and uniqueness under two practical information scenarios.
 
+## 中文摘要
+
+本文《Incorporating Bounded Rationality into Electric Vehicle Highway Charging Decisions: A Bayesian Game Analysis》（IEEE IoT-J 2025，DOI: 10.1109/JIOT.2025.3530449）研究电动汽车驾驶员在高速公路上的充电决策问题。驾驶员具有有限理性（里程焦虑），且电池荷电状态（SoC）为私人信息。我们将该问题建模为贝叶斯博弈，证明贝叶斯纳什均衡（BNE）在两种信息情形下的存在性与唯一性，并基于唯一性设计二分搜索算法。使用英国 A1/A2 高速公路真实交通数据和新加坡电价数据的仿真表明：高风险厌恶使充电决策阈值从 33.3% 提高到 45.7%，排队长度最高可增至 4 倍；所提方法将电动汽车累计成本降至 NRA 方法的 56%、Residual 方法的 77%。
+
+**关键词**：电动汽车、高速公路充电、有限理性、里程焦虑、贝叶斯博弈、贝叶斯纳什均衡、前景理论、充电站运营。
+
 ---
 
 ## Key Contributions
+
+Main contributions of this paper on bounded-rationality highway charging (IEEE IoT-J 2025):
 
 1. **Novel bounded rationality framework**: A prospect-theory-based range anxiety model that captures drivers' tendency to reserve more energy than theoretically necessary, with two thresholds (safe SoC and danger SoC) and a convex anxiety function.
 
@@ -108,6 +124,8 @@ We model this as a **Bayesian game** and solve for the **Bayesian Nash Equilibri
 ---
 
 ## Method Summary
+
+Model setup used in this paper on bounded-rationality highway charging (IEEE IoT-J 2025):
 
 ### System Model
 
@@ -174,6 +192,8 @@ Entrance 2 --> CS2 --> CS3 (95km)  --> CS4 (145km) --> Exit 1
 ---
 
 ## Repository Structure
+
+Project layout of the MATLAB implementation for this paper:
 
 ```
 codes/
@@ -396,6 +416,8 @@ Set `save_flag = 1` in `global_init.m` to save figures as `.jpg` and `.fig` file
 
 ## Key Parameters
 
+Calibrated parameters for the bounded-rationality highway charging model in this paper:
+
 All monetary values are in **CNY** (Chinese Yuan). Distance in **km**. Time in **hours** (simulation steps in 15-minute intervals).
 
 ### Default Parameters (from `global_init.m` and paper Table 1)
@@ -437,6 +459,8 @@ All monetary values are in **CNY** (Chinese Yuan). Distance in **km**. Time in *
 ---
 
 ## Mathematical Model
+
+Equations behind the Bayesian Nash Equilibrium and range anxiety model in this paper:
 
 ### Range Anxiety (Prospect Theory)
 
@@ -522,6 +546,8 @@ where `D` is the predicted charging demand (from the BNE simulation) and `Pe` is
 
 ## Key Findings
 
+Main results of this paper on bounded-rationality highway charging (IEEE IoT-J 2025):
+
 1. **Risk aversion significantly impacts charging decisions**: The decision point increases from 33.3% (perfectly rational) to 45.7% (high risk aversion, lambda=5), meaning anxious drivers charge much earlier.
 
 2. **Network-wide effects**: Higher risk aversion shifts charging demand to earlier stations (CS 1-3), reducing demand at later stations (CS 4-5). Queue lengths can be up to 4x longer under high anxiety.
@@ -542,22 +568,26 @@ If you use this code in your research, please cite both the journal paper and it
 
 ```bibtex
 @article{yan2025incorporating,
-  title={Incorporating bounded rationality into electric vehicle highway charging decisions: A bayesian game analysis},
+  title={Incorporating Bounded Rationality into Electric Vehicle Highway Charging Decisions: A Bayesian Game Analysis},
   author={Yan, Huanyu and Tang, Xiaoying},
   journal={IEEE Internet of Things Journal},
   volume={12},
   number={11},
   pages={15249--15260},
   year={2025},
+  doi={10.1109/JIOT.2025.3530449},
+  url={https://doi.org/10.1109/JIOT.2025.3530449},
   publisher={IEEE}
 }
 
 @inproceedings{yan2023incorporating,
-  title={Incorporating Range Anxiety into Electric Vehicle Highway Charging Decisions: A Bayesian Game Analysis✱},
+  title={Incorporating Range Anxiety into Electric Vehicle Highway Charging Decisions: A Bayesian Game Analysis},
   author={Yan, Huanyu and Tang, Xiaoying},
   booktitle={Proceedings of the 14th ACM International Conference on Future Energy Systems},
   pages={184--188},
-  year={2023}
+  year={2023},
+  doi={10.1145/3575813.3595195},
+  url={https://doi.org/10.1145/3575813.3595195}
 }
 ```
 
@@ -586,6 +616,9 @@ Third-party files (`hatchfill2.m`, `legendflex.m`, `getpos.m`) are included unde
 project_name: ev-highway-charging-bayesian-game
 paper_title: "Incorporating Bounded Rationality into Electric Vehicle Highway Charging Decisions: A Bayesian Game Analysis"
 paper_url: "https://ieeexplore.ieee.org/abstract/document/10843718/"
+paper_doi: "10.1109/JIOT.2025.3530449"
+arxiv: "https://arxiv.org/abs/2608.16132"
+repository: "https://github.com/T-Lab-CUHKSZ/IOTJ25-bounded-rationality-ev-highway-charging-game"
 earlier_version_doi: "10.1145/3575813.3595195"
 journal: "IEEE Internet of Things Journal"
 year: 2025
@@ -598,6 +631,24 @@ authors:
     orcid: "0000-0003-3955-1195"
 language: MATLAB
 license: MIT
+keywords:
+  - electric vehicle
+  - highway charging
+  - bounded rationality
+  - range anxiety
+  - prospect theory
+  - Bayesian game
+  - Bayesian Nash equilibrium
+  - charging station operation
+keywords_zh:
+  - 电动汽车
+  - 高速公路充电
+  - 有限理性
+  - 里程焦虑
+  - 贝叶斯博弈
+  - 贝叶斯纳什均衡
+  - 前景理论
+  - 充电站运营
 dependencies:
   - MATLAB R2020+
   - Optimization Toolbox (for linprog)
